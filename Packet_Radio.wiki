@@ -3,7 +3,7 @@
 
 = Introduction =
 
-Packet Radio for Ham Radio use Down load for free.
+Packet Radio for Ham Radio use Download for free, Sill need lots of work, looking for help and/or testers.
 
 
 = Details =
