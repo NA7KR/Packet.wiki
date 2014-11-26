@@ -8,7 +8,7 @@ Packet Radio for Ham Radio use Down load for free.
 
 = Details =
 
-  * Works it Com ports  
+  * Works with Com ports  
   * Telnet
   * SSH
   * BBS
