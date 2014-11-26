@@ -8,10 +8,12 @@ Packet Radio for Ham Radio use Down load for free.
 
 = Details =
 
-Add your content here.  Format your content with:
   * Works it Com ports  
   * Telnet
   * SSH
   * BBS
   * Node
   * DX Cluster
+
+Please contact me at kevin@na7kr.us
+http://na7kr.us
