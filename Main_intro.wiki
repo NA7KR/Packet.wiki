@@ -14,7 +14,7 @@ Cluster
 <a href="https://code.google.com/p/packet-radio/w/list">Wiki</a>
 
 
-<a href="install.html">Install ODBC</a> 
+<a href="https://code.google.com/p/packet-radio/wiki/Install_odbc">Install ODBC</a> 
 
 <a href="https://code.google.com/p/packet-radio/source/checkout">Source Code C#</a>
 
