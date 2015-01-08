@@ -24,10 +24,10 @@ Cluster
 <a href="mailto:kevin@na7kr.us?subject=Packet%20Radio%20Help">To help with code
 please contact me</a>
 
-<img width=1282 height=676 src="http://packet.na7kr.us/application/images/10.JPG" v:shapes="Picture_x0020_1">
+<img src="http://packet.na7kr.us/application/images/10.JPG" />
 
-<img width=1286 height=822 src="http://packet.na7kr.us/application/images/11.JPG" v:shapes="Picture_x0020_2"><![endif]><span
+<img src="http://packet.na7kr.us/application/images/11.JPG" />
 
-<img width=1284 height=671 src="http://packet.na7kr.us/application/images/12.JPG" v:shapes="Picture_x0020_3"><![endif]><span
+<img src="http://packet.na7kr.us/application/images/12.JPG" />
 
-<img width=1295 height=677 src="http://packet.na7kr.us/application/images/13.JPG" v:shapes="Picture_x0020_3"><![endif]><span
+<img src="http://packet.na7kr.us/application/images/13.JPG" />
