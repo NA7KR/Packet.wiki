@@ -1,29 +1,29 @@
-4
+= Introduction =
 Packet Radio Application free for all Radio Hams
 
 Install ODBC with Access
 
 Go to control panel
-
-<img width=624 height=501 id="_x0000_i1033" src="images/9.png">
+= Details =
+<img src="http://packet.na7kr.us/application/images/9.png" />
 
 Administrator Tools
 
-<img width=624 height=498 id="_x0000_i1032" src="images/8.png">
+<img src="http://packet.na7kr.us/application/images/8.png" />
 
 ODBC Data Source
 
 User or System DSN  DSN System  is recommended)
 
-<img width=608 height=433 id="_x0000_i1031" src="images/7.png">
+<img src="http://packet.na7kr.us/application/images/7.png" />
 
 Add
 
-<img width=479 height=360 id="_x0000_i1030" src="images/6.png">
+<img src="http://packet.na7kr.us/application/images/6.png" />
 
 Driver do Microsoft Access 
 
-<img width=481 height=320 id="_x0000_i1029" src="images/5.png">
+<img src="http://packet.na7kr.us/application/images/5.png" />
 
 Must be named Packet
 
@@ -34,14 +34,14 @@ Path does not care about where you put it
 
 Will get message like this
 
-<img width=475 height=175 id="_x0000_i1027" src="images/3.png">
+<img src="http://packet.na7kr.us/application/images/3.png" />
 
 OK
 
-<img width=482 height=317 id="_x0000_i1026" src="images/2.png">
+<img src="http://packet.na7kr.us/application/images/2.png" />
 
 OK
 
-<img width=607 height=427 id="_x0000_i1025" src="images/1.png">
+<img src="http://packet.na7kr.us/application/images/1.png" />
 
 Done
