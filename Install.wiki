@@ -30,7 +30,7 @@ Must be named Packet
 
 Path does not care about where you put it
 
-<img width=553 height=375 id="_x0000_i1028" src="images/4.png">
+<src="images/4.png">
 
 Will get message like this
 
