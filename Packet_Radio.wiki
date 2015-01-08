@@ -1,0 +1,28 @@
+#labels Featured,Phase-Requirements
+#Packet Radio Introduction to by software
+
+= Introduction =
+
+Packet Radio for Ham Radio use Download for free, Sill need lots of work, looking for help and/or testers.
+
+
+= Details =
+
+  * Works with Com ports  
+  * Telnet
+  * SSH
+  * BBS
+  * Node
+  * DX Cluster
+
+Please contact me at kevin@na7kr.us
+
+http://na7kr.us
+
+Packet radio is a digital radio communications mode. Earlier digital modes were telegraphy (Morse Code), teleprinter (Baudot) and facsimile. Like those earlier modes, packet was intended as a way to reliably transmit written information. The primary advantage was initially expected to be increased speed, but as the protocol developed, other capabilities surfaced.
+
+By the early 1990s, packet radio was recognized as a way not only to send text, but also to send files (including small computer programs), handle repetitive transmissions, control remote systems, etc.
+
+The technology itself was a leap forward, making it possible for nearly any packet station to act as a digipeater, linking distant stations with each other through ad hoc networks. This makes packet especially useful for emergency communications. In addition, mobile packet radio stations can automatically transmit their location, and check in periodically with the network to show that they are still operating.
+
+The most common use of packet is in amateur radio, to construct wireless computer networks. Packet radio uses the AX.25 (Amateur X.25) data link layer protocol, derived from the X.25 protocol suite and adapted for amateur radio use. AX.25 was developed in the 1970s and is based on the wired network protocol X.25. AX.25 includes a digipeater field to allow other stations to automatically repeat packets to extend the range of transmitters. One advantage is that every packet sent contains the sender's and recipient's amateur radio callsign, thus providing station identification with every transmission.
