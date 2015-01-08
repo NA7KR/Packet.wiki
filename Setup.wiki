@@ -1,6 +1,16 @@
-#Setup
+
 
 <img src="http://packet.na7kr.us/application/images/config.png" />
+Echo optional is no echo from remote BBS
+
+Prompt Most match the end BBS> 
+
+UserName Prompt must match Callsign : or what ever your bbs sends
+
+Password Prompt must match Password : or what ever your bbs sends
+
+Start number if on comport commect and do a listing and take the last number. 
+on Telnet can start from 1 of you like.
 
 <img src="http://packet.na7kr.us/application/images/terminal.png" />
 
