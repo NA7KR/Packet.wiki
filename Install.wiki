@@ -1,10 +1,9 @@
-= Introduction =
-Packet Radio Application free for all Radio Hams
+= Packet Radio Application free for all Radio Hams =
 
-Install ODBC with Access
+= Install ODBC with Access =
 
 Go to control panel
-= Details =
+
 <img src="http://packet.na7kr.us/application/images/9.png" />
 
 Administrator Tools
