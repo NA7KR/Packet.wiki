@@ -1,5 +1,4 @@
-<html>
-<body>
+
 Packet Radio Application free for all Radio Hams
 
 Install ODBC with Access
@@ -45,9 +44,3 @@ OK
 <img width=607 height=427 id="_x0000_i1025" src="images/1.png">
 
 Done
-
-
-
-</body>
-
-</html>
