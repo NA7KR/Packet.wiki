@@ -1,4 +1,4 @@
-2
+3
 Packet Radio Application free for all Radio Hams
 
 Install ODBC with Access
@@ -29,8 +29,8 @@ Must be named Packet
 
 Path does not care about where you put it
 
-add<images/4.png>
 
+<img src="https://code.google.com/p/packet-radio/wiki/images/4.png" alt="4"/>
 Will get message like this
 
 <img width=475 height=175 id="_x0000_i1027" src="images/3.png">
