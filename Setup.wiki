@@ -1,6 +1,7 @@
 
 
 <img src="http://packet.na7kr.us/application/images/config.png" />
+
 Echo optional is no echo from remote BBS
 
 Prompt Most match the end BBS> 
