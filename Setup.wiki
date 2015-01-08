@@ -2,6 +2,6 @@
 
 <img src="http://packet.na7kr.us/application/images/config.png" />
 
-<img src="http://packet.na7kr.us/application/images/erminal.png" />
+<img src="http://packet.na7kr.us/application/images/terminal.png" />
 
 <img src="http://packet.na7kr.us/application/images/key.png" />
