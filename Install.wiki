@@ -1,60 +1,52 @@
-
+<html>
+<body>
 Packet Radio Application free for all Radio Hams
 
 Install ODBC with Access
 
 Go to control panel
 
-<img width=624 height=501 id="_x0000_i1033" src="images/9.png"></span></p>
+<img width=624 height=501 id="_x0000_i1033" src="images/9.png">
 
-Administrator Tools</p>
+Administrator Tools
 
-<p class=c2><span style='mso-no-proof:yes'><img width=624 height=498
-id="_x0000_i1032" src="images/8.png"></span></p>
+<img width=624 height=498 id="_x0000_i1032" src="images/8.png">
 
-<p class=c2>ODBC Data Source <span class=GramE>( or</span> 32bit )</p>
+ODBC Data Source
 
-<p class=c2>User or System DSN <span class=GramE>( System</span> DSN is
-recommended)</p>
+User or System DSN  DSN System  is recommended)
 
-<p class=c2><span style='mso-no-proof:yes'><img width=608 height=433
-id="_x0000_i1031" src="images/7.png"></span></p>
+<img width=608 height=433 id="_x0000_i1031" src="images/7.png">
 
-<p class=c2>Add</p>
+Add
 
-<p class=c2><span style='mso-no-proof:yes'><img width=479 height=360
-id="_x0000_i1030" src="images/6.png"></span></p>
+<img width=479 height=360 id="_x0000_i1030" src="images/6.png">
 
-<p class=c2>Driver do Microsoft Access (*.<span class=SpellE>mdb</span>)</p>
+Driver do Microsoft Access 
 
-<p class=c2><span style='mso-no-proof:yes'><img width=481 height=320
-id="_x0000_i1029" src="images/5.png"></span></p>
+<img width=481 height=320 id="_x0000_i1029" src="images/5.png">
 
-<p class=c2>Must be named Packet</p>
+Must be named Packet
 
-<p class=c2>Path does not care about where you put it</p>
+Path does not care about where you put it
 
-<p class=c2><span style='mso-no-proof:yes'><img width=553 height=375
-id="_x0000_i1028" src="images/4.png"></span></p>
+<img width=553 height=375 id="_x0000_i1028" src="images/4.png">
 
-<p class=c2>Will get message like this</p>
+Will get message like this
 
-<p class=c2><span style='mso-no-proof:yes'><img width=475 height=175
-id="_x0000_i1027" src="images/3.png"></span></p>
+<img width=475 height=175 id="_x0000_i1027" src="images/3.png">
 
-<p class=c2>OK</p>
+OK
 
-<p class=c2><span style='mso-no-proof:yes'><img width=482 height=317
-id="_x0000_i1026" src="images/2.png"></span></p>
+<img width=482 height=317 id="_x0000_i1026" src="images/2.png">
 
-<p class=c2>OK</p>
+OK
 
-<p class=c2><span style='mso-no-proof:yes'><img width=607 height=427
-id="_x0000_i1025" src="images/1.png"></span></p>
+<img width=607 height=427 id="_x0000_i1025" src="images/1.png">
 
-<p class=c2>Done</p>
+Done
 
-</div>
+
 
 </body>
 
