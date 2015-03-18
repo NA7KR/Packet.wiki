@@ -11,12 +11,12 @@ BBS
 Cluster
 
 
-<a href="https://code.google.com/p/packet-radio/w/list">Wiki</a>
+<a href="https://github.com/NA7KR/Packet/wiki">Wiki</a>
 
 
-<a href="https://code.google.com/p/packet-radio/wiki/Install_odbc">Install ODBC</a> 
+<a href="https://github.com/NA7KR/Packet/wiki/Install_odbc">Install ODBC</a> 
 
-<a href="https://code.google.com/p/packet-radio/source/checkout">Source Code C#</a>
+<a href="https://github.com/NA7KR/Packet.git">Source Code C#</a>
 
 
 (Made with Visual Studio and Reshaper)
