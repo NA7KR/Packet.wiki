@@ -1,41 +1,41 @@
 Go to Control Panel
 
-[[http://packet.na7kr.us/application/images/Snap1.png]]
+[[http://packet.na7kr.us/images/Snap1.png]]
 
 Small
 
-[[http://packet.na7kr.us/application/images/Snap2.png]]
+[[http://packet.na7kr.us/images/Snap2.png]]
 
 Administrative Tools
 
-[[http://packet.na7kr.us/application/images/Snap3.png]]
+[[http://packet.na7kr.us/images/Snap3.png]]
 
 ODBC (May say 32bit)
 
-[[http://packet.na7kr.us/application/images/Snap4.png]]
+[[http://packet.na7kr.us/images/Snap4.png]]
 
 System DSN
 Add
 
-[[http://packet.na7kr.us/application/images/Snap5.png]]
+[[http://packet.na7kr.us/images/Snap5.png]]
 Driver do Microsoft Access (*.mdb)
 
 Finish
 
-[[http://packet.na7kr.us/application/images/Snap6.png]]
+[[http://packet.na7kr.us/images/Snap6.png]]
 
 Packet ( Must be that name)
 Create
 
-[[http://packet.na7kr.us/application/images/Snap7.png]]
+[[http://packet.na7kr.us/images/Snap7.png]]
 
 Save and name what you like
 OK
 
-[[http://packet.na7kr.us/application/images/Snap8.png]]
+[[http://packet.na7kr.us/images/Snap8.png]]
 
 OK
 
-[[http://packet.na7kr.us/application/images/Snap9.png]]
+[[http://packet.na7kr.us/images/Snap9.png]]
 
 Close
